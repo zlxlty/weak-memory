@@ -1,7 +1,5 @@
 # How do I know if `Relaxed` is enough?
 
-*A CS 1715 final project on weak memory in Lean*
-
 When I first learned about atomics in Rust, the part of `flag.store(1, Ordering::Release)` that confused me was the second argument. How was I supposed to know which ordering to put there?
 
 I had to make that choice in my CS 1680 networks final project. Suppose someone pointed at one of my stores and asked, "What would go wrong if you changed this to `Relaxed`?" I wasn't sure how to show them. And if I thought `Relaxed` was already enough, what would count as a proof?
